@@ -1,10 +1,10 @@
+![Spolefy Banner](spolefy_banner.jpeg)
+
 # Spolefy
 
 ![Spolefy Logo](spolefy.png)
 
 **Spotify, but better.**
-
-![Spolefy Banner](spolefy_banner.jpeg)
 
 A desktop music and video app powered by YouTube.
 
