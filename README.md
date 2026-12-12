@@ -1,12 +1,12 @@
+![Spolefy Banner](spolefy_banner.jpeg)
 
+![Spolefy Logo](spolefy.png)
 
-\<p align="center">   \<img src="spolefy.png" width="130" alt="Spolefy Logo"> \</p>
+# Spolefy
 
-\<h1 align="center">Spolefy\</h1>
+**Spotify, but better.**
 
-\<p align="center">   \<strong>Spotify, but better.\</strong> \</p>
-
-\<p align="center">   A desktop music and video app powered by YouTube. \</p>
+A desktop music and video app powered by YouTube.
 
 ---
 
