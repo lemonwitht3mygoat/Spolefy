@@ -1,8 +1,14 @@
-# Spolefy
 
-Spotify, but better.
 
-Spolefy is a desktop music and video app. It plays YouTube videos and audio. It has playlists, liked videos, profiles, and a seasonal theme.
+\<p align="center">   \<img src="spolefy.png" width="130" alt="Spolefy Logo"> \</p>
+
+\<h1 align="center">Spolefy\</h1>
+
+\<p align="center">   \<strong>Spotify, but better.\</strong> \</p>
+
+\<p align="center">   A desktop music and video app powered by YouTube. \</p>
+
+---
 
 ## Features
 
@@ -38,5 +44,6 @@ Spolefy is a desktop music and video app. It plays YouTube videos and audio. It 
 
 ## Version
 
-Current version: `6.0.0 Beta`
-Created with Freebuff
+**Current version:** `6.0.0 Beta`
+
+Created with Freebuff.
