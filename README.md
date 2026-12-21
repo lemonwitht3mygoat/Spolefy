@@ -10,6 +10,8 @@ A desktop music and video app powered by YouTube.
 
 ---
 
+btw the README wont get updated or rarely, keep in mind that there are newer features or/and removed features here.
+
 ## Features
 
 - Play YouTube videos and audio
@@ -24,7 +26,7 @@ A desktop music and video app powered by YouTube.
 
 ## Install
 
-1. Download `Spolefy-Setup-6.0.0-Beta.bat`.
+1. Download `the latest release`.
 2. Run the file.
 3. Wait for it to finish.
 4. Open Spolefy.
@@ -44,6 +46,6 @@ A desktop music and video app powered by YouTube.
 
 ## Version
 
-**Current version:** `6.0.0 Beta`
+**Current version:** `version number`
 
 Created with Freebuff.
